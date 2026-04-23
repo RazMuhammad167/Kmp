@@ -1,0 +1,18 @@
+# GitHub Linguist configuration
+# Force GitHub to recognize this repository primarily as Kotlin by ignoring other components
+
+iosApp/** linguist-vendored
+*.swift linguist-vendored
+*.pbxproj linguist-vendored
+*.h linguist-vendored
+*.m linguist-vendored
+
+gradle/** linguist-vendored
+gradlew linguist-generated
+gradlew.bat linguist-generated
+build/** linguist-vendored
+.gradle/** linguist-vendored
+
+# Explicitly mark Kotlin files
+*.kt linguist-language=Kotlin
+*.kts linguist-language=Kotlin
